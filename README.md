@@ -48,8 +48,9 @@ conda create -n aerith python=3.12
 conda activate aerith
 ```
 
-### 3. Install PyTorch (CUDA 11.8)
-Note: We use PyTorch 2.1.1 which is compatible with Mamba 2.2.2.
+### 3. Install PyTorch (CUDA 12.4)
+
+Note: We use PyTorch 2.6.0 which is compatible with Mamba 2.2.4.
 ```bash
 pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
 ```
@@ -68,9 +69,9 @@ pip install mamba-ssm==2.2.4
 
 ## ⚡ Usage
 
-You can get the pre-trained model here: https://github.com/JierunChen/FasterNet/releases/download/v1.0/fasternet_t0-epoch.281-val_acc1.71.9180.pth
+You can get the pre-trained model here: [FastNet]( https://github.com/JierunChen/FasterNet/releases/download/v1.0/fasternet_t0-epoch.281-val_acc1.71.9180.pth)
 
-## Training
+## :rocket:Training
 
 ```
 python train_supervision.py -c ./config/LandCoverai/LandMamba.py
@@ -84,7 +85,7 @@ python train_supervision.py -c ./config/DeepGlobeLC/LandMamba.py
 python train_supervision.py -c ./config/LoveDA/LandMamba.py
 ```
 
-## Testing
+## :100: Testing
 
 ```
 python LandCover_test.py -c ./config/LandCoverai/LandMamba.py -o /root/results/LandCoverai/LandMamba --rgb -t 'lr'
