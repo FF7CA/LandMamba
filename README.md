@@ -8,8 +8,7 @@
 
 ## 📖 Introduction
 
-1.  This is the code for our paper:  LandMamba: A high-precision land use segmentation framework integrating state space2
-    models with frequency-space decoupling
+1.  This is the code for our paper:  LandMamba: A Spatial-Frequency Collaborative Perception Framework for High-Resolution LULC Mapping
 
 **Performance Highlights:**
 
